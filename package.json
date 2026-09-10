@@ -10,7 +10,7 @@
     "@types/aws-lambda": "^8.10.162",
     "@types/jest": "^30.0.0",
     "@types/node": "^24.13.3",
-    "@typescript-eslint/eslint-plugin": "^8.66.0",
+    "@typescript-eslint/eslint-plugin": "^8.69.0",
     "@typescript-eslint/parser": "^8.66.0",
     "commitizen": "^4.3.2",
     "cz-conventional-changelog": "^3.3.0",
